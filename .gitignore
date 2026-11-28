@@ -4,3 +4,24 @@ dist/
 !.ghe/inventory.json
 *.log
 .env
+
+# gherkin-ai CLI Logs, Telemetry & Secrets
+.gherkin-ai/*
+!.gherkin-ai/constitution.yaml
+*.jsonl
+telemetry.jsonl
+.env.local
+
+# Build outputs
+target/
+build/
+.gradle/
+**/bin/Debug/
+**/bin/Release/
+**/obj/
+_build/
+deps/
+.dart_tool/
+__pycache__/
+.pytest_cache/
+.next/

@@ -7,10 +7,10 @@
       "contracts": {
         "contracts/accounts/ADR-Account.md": "ba715fd3f0fe364608f4ec2476717a88a966db61a034d4075d0b8e89921eb821",
         "contracts/accounts/openapi.json": "47b53838f52ee25fbbabf778f33c49fd3b500925a71a2dcdb68155d655d625c8",
-        "openapi.json": "6d2bb5d00f85a7e241caf5bbf80a45a9bdc5a1259c0d7a88e8e014f5d98dc602",
+        "openapi.json": "ab90f1fb4ac006f9cd1ffd863aaf48bdebe649a263027789edf16416cd7ed86a",
         "contracts.ts": "d59998098b3f1d425226756b3b83e38136f325143ee69551e0f3bb215a87504b",
         "contracts/accounts/asyncapi.json": "7c347e5e0dd5d26f133cb0342439cc58c3801c9a29b4ff59ae39fa03eaa1ddc2",
-        "asyncapi.json": "dc501c2850c8617afc3ae395c535829cdbcd621d1da3191cf5e59e7534f4e201"
+        "asyncapi.json": "c54c72abc4c3d02d5c51b3190b79e2e3a4c209c7b3a1694ccc4d6407e040e201"
       }
     },
     "features/transfers.feature": {
@@ -45,21 +45,21 @@
       "type": "other",
       "checksum": "55d59881c0d49529b10e48f4b0363f0e799981f307197fe7e079adaa03bab1fd",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "asyncapi.json",
       "type": "contract",
       "checksum": "dc501c2850c8617afc3ae395c535829cdbcd621d1da3191cf5e59e7534f4e201",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:55:26.891Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "contracts.ts",
       "type": "contract",
       "checksum": "53fcec341d2e5fbfaebcae3aba40112d30e9381e797af37a0a8c6892e995ae53",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "contracts/accounts/ADR-Account.md",
@@ -143,14 +143,14 @@
       "type": "fixture",
       "checksum": "0a44d3f0aac1b6800845eb9f37174fd106106ab4b00ad0667d906755df447718",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "frontend/angular.json",
       "type": "test",
       "checksum": "5e001e2682a9448621251346e04533d1fe58923f563ee7f571debc6457927a0b",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "frontend/package.json",
@@ -227,7 +227,7 @@
       "type": "test",
       "checksum": "ae03e76883e34fe0ce858371913c46da59d693cddf045906912170e4a84bef64",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:55:26.891Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "frontend/src/app/sign-in.component.ts",
@@ -332,7 +332,7 @@
       "type": "openapi",
       "checksum": "6d2bb5d00f85a7e241caf5bbf80a45a9bdc5a1259c0d7a88e8e014f5d98dc602",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:55:26.891Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "package.json",
@@ -353,28 +353,28 @@
       "type": "prompt",
       "checksum": "0da928e076073ab0ef30d53a2f0c5c61083494e8961199bd42fdc637e492089d",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "prompts/domain-agent.md",
       "type": "prompt",
       "checksum": "d637cb6cd8b9c72ab07bd0669362c264183f26fc93ae7f2d4e9031041729140e",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "prompts/qa-agent.md",
       "type": "prompt",
       "checksum": "d08ee9a3f3056d7e8d3035043d351618e4f069d956503b2651a1f1f0b022f208",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "seed.sql",
       "type": "fixture",
       "checksum": "f7a2d593d04ed29dacf54d00fba0797bdfdc45b40334a09b7216ef8f26db4a8f",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "src/account/account.controller.ts",
@@ -409,7 +409,7 @@
       "type": "test",
       "checksum": "6236ef7c08382ae8056cfc15c36300bbd6cec9eaa5bc27453a9f22d05b060b58",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:55:26.891Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "src/auth/jwt-tenant.guard.ts",
@@ -493,14 +493,14 @@
       "type": "test",
       "checksum": "e21532841fd7da3b4c1d88779c5dfca6a0243675014b60825003e28078d7fba0",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "src/runtime/contract.ts",
       "type": "test",
       "checksum": "78937aee407ed1c7703bcbc0262cc2ffa438fe554a61002725a554ecba12604a",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "src/runtime/inbox-consumer.ts",
@@ -549,7 +549,7 @@
       "type": "test",
       "checksum": "fb1338d27d2b8fe90262bb6f6faeda0bd6c75185d3a85d16004f72225d382fb4",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "src/runtime/saga.ts",
@@ -570,7 +570,7 @@
       "type": "test",
       "checksum": "e87060f600ddd9d9938240e5223c98ada9e68d7f529bad9cb3993cdff782e3c3",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "src/transfer/domain/transfer.aggregate.spec.ts",
@@ -612,7 +612,7 @@
       "type": "test",
       "checksum": "1918680b021729adadf2ddef2b49be18eba349aa274b3330941248840a0d6bc1",
       "feature": "features/transfers.feature",
-      "generatedAt": "2026-11-28T01:56:34.164Z"
+      "generatedAt": "2026-11-28T09:48:00.239Z"
     },
     {
       "filePath": "test/integration/transfer.http.int-spec.ts",
