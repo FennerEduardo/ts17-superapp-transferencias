@@ -1,0 +1,654 @@
+{
+  "version": "2",
+  "cliVersion": "3.6.0",
+  "features": {
+    "features/accounts.feature": {
+      "checksum": "8e6febfcf9269a5aa41e742df96558c87866c7828158d09b8793612757f3deb3",
+      "contracts": {
+        "contracts/accounts/ADR-Account.md": "ba715fd3f0fe364608f4ec2476717a88a966db61a034d4075d0b8e89921eb821",
+        "contracts/accounts/openapi.json": "47b53838f52ee25fbbabf778f33c49fd3b500925a71a2dcdb68155d655d625c8",
+        "openapi.json": "6d2bb5d00f85a7e241caf5bbf80a45a9bdc5a1259c0d7a88e8e014f5d98dc602",
+        "contracts.ts": "d59998098b3f1d425226756b3b83e38136f325143ee69551e0f3bb215a87504b",
+        "contracts/accounts/asyncapi.json": "7c347e5e0dd5d26f133cb0342439cc58c3801c9a29b4ff59ae39fa03eaa1ddc2",
+        "asyncapi.json": "dc501c2850c8617afc3ae395c535829cdbcd621d1da3191cf5e59e7534f4e201"
+      }
+    },
+    "features/transfers.feature": {
+      "checksum": "22c1756096e637f70234b4c4b221351659bcccdaad2c1f8a5a6dd0406885ae24",
+      "contracts": {
+        "contracts/transfers/ADR-Transfer.md": "55d59881c0d49529b10e48f4b0363f0e799981f307197fe7e079adaa03bab1fd",
+        "contracts/transfers/openapi.json": "2c7c9292f96ce8d480b0ae9d539cb01fa6923df1041644041e8edb3ba9e0bed9",
+        "openapi.json": "6d2bb5d00f85a7e241caf5bbf80a45a9bdc5a1259c0d7a88e8e014f5d98dc602",
+        "contracts.ts": "53fcec341d2e5fbfaebcae3aba40112d30e9381e797af37a0a8c6892e995ae53",
+        "contracts/transfers/asyncapi.json": "3960b21084776605129d5fb2b9fe5bf2f7b8362436178f73c41f47fe3bafed87",
+        "asyncapi.json": "dc501c2850c8617afc3ae395c535829cdbcd621d1da3191cf5e59e7534f4e201"
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "filePath": ".dockerignore",
+      "type": "test",
+      "checksum": "24a2d166089e691663ae1f8440d87dcff0d08b861e09b4becd5d1c8d048c8fae",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": ".env.example",
+      "type": "config",
+      "checksum": "e1b8c7edebf60f7945d323c23d636c9b8cba69c6e107e71e4c7d70a97172db9a",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "ADR-001-architecture-decisions.md",
+      "type": "other",
+      "checksum": "55d59881c0d49529b10e48f4b0363f0e799981f307197fe7e079adaa03bab1fd",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "asyncapi.json",
+      "type": "contract",
+      "checksum": "dc501c2850c8617afc3ae395c535829cdbcd621d1da3191cf5e59e7534f4e201",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "contracts.ts",
+      "type": "contract",
+      "checksum": "53fcec341d2e5fbfaebcae3aba40112d30e9381e797af37a0a8c6892e995ae53",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "contracts/accounts/ADR-Account.md",
+      "type": "other",
+      "checksum": "ba715fd3f0fe364608f4ec2476717a88a966db61a034d4075d0b8e89921eb821",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "contracts/accounts/asyncapi.json",
+      "type": "contract",
+      "checksum": "7c347e5e0dd5d26f133cb0342439cc58c3801c9a29b4ff59ae39fa03eaa1ddc2",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "contracts/accounts/openapi.json",
+      "type": "openapi",
+      "checksum": "47b53838f52ee25fbbabf778f33c49fd3b500925a71a2dcdb68155d655d625c8",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "contracts/transfers/ADR-Transfer.md",
+      "type": "other",
+      "checksum": "55d59881c0d49529b10e48f4b0363f0e799981f307197fe7e079adaa03bab1fd",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "contracts/transfers/asyncapi.json",
+      "type": "contract",
+      "checksum": "3960b21084776605129d5fb2b9fe5bf2f7b8362436178f73c41f47fe3bafed87",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "contracts/transfers/openapi.json",
+      "type": "openapi",
+      "checksum": "2c7c9292f96ce8d480b0ae9d539cb01fa6923df1041644041e8edb3ba9e0bed9",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "cucumber.js",
+      "type": "test",
+      "checksum": "c26c8fcfc25e83d0713b8d30a381a69d17e7f8ed37100c40d245ffd762600697",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "docker-compose.yml",
+      "type": "config",
+      "checksum": "41394ee77c2a7a0fa69d8fa560007b38ba73f1dffe29c551b6f8b3ffd7c92a01",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "Dockerfile",
+      "type": "test",
+      "checksum": "ee4ab0da1eef85e8a03bfda1172eae71a3483c61570b2becb026289f0bac88f2",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "features/accounts.feature",
+      "type": "other",
+      "checksum": "8e6febfcf9269a5aa41e742df96558c87866c7828158d09b8793612757f3deb3",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "features/transfers.feature",
+      "type": "other",
+      "checksum": "22c1756096e637f70234b4c4b221351659bcccdaad2c1f8a5a6dd0406885ae24",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "fixtures.ts",
+      "type": "fixture",
+      "checksum": "0a44d3f0aac1b6800845eb9f37174fd106106ab4b00ad0667d906755df447718",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "frontend/angular.json",
+      "type": "test",
+      "checksum": "5e001e2682a9448621251346e04533d1fe58923f563ee7f571debc6457927a0b",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "frontend/package.json",
+      "type": "test",
+      "checksum": "0205fef7435303bbf3500acae8d709a422e2a98b4aa6d3802505bdbee1846b5f",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/src/app/account-panel.component.spec.ts",
+      "type": "test",
+      "checksum": "1d9384b1b3ec1290b418aae07c3adaccd39964b0e9a7fdd8bfd5e61814de32b5",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/src/app/account-panel.component.ts",
+      "type": "test",
+      "checksum": "88ee393602757a3fe57a214c00c191721649336aa8142412c689620da12af315",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/src/app/api/account-client.spec.ts",
+      "type": "test",
+      "checksum": "71d9de7f8f05eccb6cc2432b47ff58f11262f678f388af4070f3742f360ce211",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/src/app/api/account-client.token.ts",
+      "type": "test",
+      "checksum": "ee7776c280a1fec7c02aca855c2825274f2350156b31eafa52f25991011d29ac",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/src/app/api/account-client.ts",
+      "type": "test",
+      "checksum": "8fea71f809f1a5458711764f543a76a85bc9f71502f9e4fb09c03a5d7b2b23ac",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/src/app/api/auth.ts",
+      "type": "test",
+      "checksum": "a4e7c3ed3379c028c1e83060f5f2ac72105a8ef10f632436928f5d7ce64e2151",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/src/app/api/transfer-client.spec.ts",
+      "type": "test",
+      "checksum": "49935c23f41d3eceeaef40f33668bebce2217d621669986095974fa98965014c",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "frontend/src/app/api/transfer-client.token.ts",
+      "type": "test",
+      "checksum": "cc1b46fd96b1baa73ef90e00a91a630673b1fdc73d08dde36a6eda9b1fae0e68",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "frontend/src/app/api/transfer-client.ts",
+      "type": "test",
+      "checksum": "78256e90a360e4972d22b1b7f0b104d93d23b3ec5fd351cf3477c071761bd9c9",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "frontend/src/app/app.component.ts",
+      "type": "test",
+      "checksum": "ae03e76883e34fe0ce858371913c46da59d693cddf045906912170e4a84bef64",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "frontend/src/app/sign-in.component.ts",
+      "type": "test",
+      "checksum": "651d35ac462e9553c9e887537a593fe9e2ac29e2b489e53a2d2932cc669982e3",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/src/app/state/account.store.spec.ts",
+      "type": "test",
+      "checksum": "158339e7117822e82012729332757a9fcb20bb49b72196b276a280b389c10bb1",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/src/app/state/account.store.ts",
+      "type": "test",
+      "checksum": "820df4bca2fc5e94b883a2d05f708621355adab4de880755e3c80251d8f3461a",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/src/app/state/transfer.store.spec.ts",
+      "type": "test",
+      "checksum": "d03ba0c4d8e57deab0958691475040ad55e023ef6322cb441f66324e3caa2ec2",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "frontend/src/app/state/transfer.store.ts",
+      "type": "test",
+      "checksum": "73ba4bc6b362d8fcaf46d75597abc964a8b30a5029b69e926f3c385d001fe335",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "frontend/src/app/transfer-panel.component.spec.ts",
+      "type": "test",
+      "checksum": "a9e4ec46d7faf222fad830ee6c429637d29100c203565359ce2cc39b88e1f068",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "frontend/src/app/transfer-panel.component.ts",
+      "type": "test",
+      "checksum": "5fee22f234d29a208009aa37ace00e68d153ce002ee39a9240f0ff2b6cc48e0c",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "frontend/src/index.html",
+      "type": "test",
+      "checksum": "1b2012bf246ac23610c489a1771e292b34043a20af554529c4faab9ac8eb438c",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/src/main.ts",
+      "type": "test",
+      "checksum": "e332004696e0b4186ae433e8c614278b375baaaf94c4c223a92a1b9a60489c2c",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/tsconfig.app.json",
+      "type": "test",
+      "checksum": "8a132c140adadb1e7d88ba5e39601e527fa23159ad62f8d2c9b60490bedd7a03",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/tsconfig.json",
+      "type": "test",
+      "checksum": "9589b3a1bb2b00140de9a6acfcaf360755afa7b28fe7d81fca55504bb70d7602",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "frontend/tsconfig.spec.json",
+      "type": "test",
+      "checksum": "f1115372f31fb52fbf9b3d0d386365c06abfa729184ac8fbc3d8cc58b220ca0a",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "jest.config.js",
+      "type": "test",
+      "checksum": "456021a6d978206c28abfd7b4ae4925a867b1626edd7515309877700831809f4",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "jest.integration.config.js",
+      "type": "test",
+      "checksum": "33884f0f1fdd1199be1d8a790765b6ec5b411aa9df06f28a7bfc94273209eff8",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "openapi.json",
+      "type": "openapi",
+      "checksum": "6d2bb5d00f85a7e241caf5bbf80a45a9bdc5a1259c0d7a88e8e014f5d98dc602",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "package.json",
+      "type": "config",
+      "checksum": "680e5da8b8776ffc5da707ac945ad6b6d56d83ce183feb6521ae66b181c3aa9b",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "prisma/schema.prisma",
+      "type": "other",
+      "checksum": "f79167f5c55424d02004f5b07fe3d847ec03b47f7033c38f41855efab2a20b8f",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "prompts/backend-agent.md",
+      "type": "prompt",
+      "checksum": "0da928e076073ab0ef30d53a2f0c5c61083494e8961199bd42fdc637e492089d",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "prompts/domain-agent.md",
+      "type": "prompt",
+      "checksum": "d637cb6cd8b9c72ab07bd0669362c264183f26fc93ae7f2d4e9031041729140e",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "prompts/qa-agent.md",
+      "type": "prompt",
+      "checksum": "d08ee9a3f3056d7e8d3035043d351618e4f069d956503b2651a1f1f0b022f208",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "seed.sql",
+      "type": "fixture",
+      "checksum": "f7a2d593d04ed29dacf54d00fba0797bdfdc45b40334a09b7216ef8f26db4a8f",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "src/account/account.controller.ts",
+      "type": "test",
+      "checksum": "3acedf4cd0b8af3e9da576688253d57394f1eb2f70c835cba5f8f62ca7ace406",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/account/account.module.ts",
+      "type": "test",
+      "checksum": "7e875ddef4a13c6838e6a2b625a62ffdcfdca5339be67134d36d002ef0a7670b",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/account/domain/account.aggregate.spec.ts",
+      "type": "test",
+      "checksum": "879fd2493b38ef7f82bcdd29467065830f53dfaae41960ac0ce6b57e1a0cae2e",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/account/domain/account.aggregate.ts",
+      "type": "test",
+      "checksum": "b186b82c2b4535a55e1f4bcccaec12571aafc7b796b854a388f076ede2a109bc",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/app.module.ts",
+      "type": "test",
+      "checksum": "6236ef7c08382ae8056cfc15c36300bbd6cec9eaa5bc27453a9f22d05b060b58",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "src/auth/jwt-tenant.guard.ts",
+      "type": "test",
+      "checksum": "b137f7d5b78e1e0dfa42f72b57cb62fdfa0ef0e2b61101adf1954f243881b62b",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/auth/jwt.ts",
+      "type": "test",
+      "checksum": "41ab598651025727e3964b0e1df154c565fc590e96042c58969304eff1e2e686",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/http/problem.filter.ts",
+      "type": "test",
+      "checksum": "c0778354fb5eb2fa9712375f048ec4a09096870012f5a0c3f88ba7afc5248189",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/http/problem.ts",
+      "type": "test",
+      "checksum": "0f63e3ad7140339a7b5c24756605205c2ea4a1650117ea7b2045bd3ff81a369b",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/http/rate-limit.ts",
+      "type": "test",
+      "checksum": "47433ef14bcc6df0b25d34d63842d37913f0ee09412cf8a1838a10b638f58735",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/infrastructure/multitenancy/tenant.storage.ts",
+      "type": "test",
+      "checksum": "09819f6dfb6c404979fcb90f286c74a398faf0f5adbbe64bb54c17279d3a9d33",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/main.ts",
+      "type": "test",
+      "checksum": "a41749b02f03bfb845b683567632ead58f3b3f272b8c13af680b713fa20c4692",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/persistence/account.repository.ts",
+      "type": "other",
+      "checksum": "31a0b8a7eab4c29697d9b3a73597f4861965fb77cebf09a1a26449170010cec9",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/persistence/transfer.repository.ts",
+      "type": "other",
+      "checksum": "bdba90fc752f1268e3904fb08011f7590e510fb12855a0ed2e87b3064a367ed8",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "src/prisma/prisma.service.ts",
+      "type": "test",
+      "checksum": "d948ce80a568086fb8f9989cc8174634ed6f62ccd0ed7ee8a037ec81ec71eb95",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/runtime/broker.ts",
+      "type": "test",
+      "checksum": "0abbbbe27e2a2d0c1b75b0b1db611750c74c9ac6765b222bd7c717c3d37d5068",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/runtime/command-service.ts",
+      "type": "test",
+      "checksum": "e21532841fd7da3b4c1d88779c5dfca6a0243675014b60825003e28078d7fba0",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "src/runtime/contract.ts",
+      "type": "test",
+      "checksum": "78937aee407ed1c7703bcbc0262cc2ffa438fe554a61002725a554ecba12604a",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "src/runtime/inbox-consumer.ts",
+      "type": "test",
+      "checksum": "26d6a1e1a55df645ae981184c67684830220ef6aa62e11385af4e2ca884672ea",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/runtime/index.ts",
+      "type": "test",
+      "checksum": "44b8dd56820640524c68a7b7fdb8394a1621ae263aaed2c5fdb67824c4ba6949",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/runtime/money.spec.ts",
+      "type": "test",
+      "checksum": "c060d78143119e9c3e9ad4e4898871f2c7f59c563c02c8cb97348189e2b09458",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/runtime/money.ts",
+      "type": "test",
+      "checksum": "c6018e363048b3ed2dfe54e4339f76ecf6867f052bee863835232502b0001e3b",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/runtime/otel.ts",
+      "type": "test",
+      "checksum": "5d581652da26143666ed78d91a63189cc154660163abfbd589bd1332055e49ba",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/runtime/outbox-relay.ts",
+      "type": "test",
+      "checksum": "edc22e6f853e656fe848832fa7731b634b4b6857c4027db0d474dda53fdbeb52",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/runtime/runtime.module.ts",
+      "type": "test",
+      "checksum": "fb1338d27d2b8fe90262bb6f6faeda0bd6c75185d3a85d16004f72225d382fb4",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "src/runtime/saga.ts",
+      "type": "test",
+      "checksum": "f6200104da1c78817893f2c6a52e4c58367c83059e423a39e4747a81421e698b",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/runtime/schema.ts",
+      "type": "test",
+      "checksum": "29398d1cd3f610a88c54241f92f9e3adb401a12dd7b9f3637b9d49c7bca96c00",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "src/runtime/telemetry.ts",
+      "type": "test",
+      "checksum": "e87060f600ddd9d9938240e5223c98ada9e68d7f529bad9cb3993cdff782e3c3",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "src/transfer/domain/transfer.aggregate.spec.ts",
+      "type": "test",
+      "checksum": "9ea637ed966cd2c346f14aa9dd277210f9b8946bedb7aacb6a636e2faaaaabe9",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "src/transfer/domain/transfer.aggregate.ts",
+      "type": "test",
+      "checksum": "1543e5496020113bb3832563e510dcf17cb51f2375262f2dcf4b2f7ff51a11bd",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "src/transfer/transfer.controller.ts",
+      "type": "test",
+      "checksum": "220679d898f52d07b9eb52652eee8bb21b69ad462c48a492d6cf4243ca2ac530",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "src/transfer/transfer.module.ts",
+      "type": "test",
+      "checksum": "024a5e9bb66ed5149e84f7fb2aaece0a4c2267682c3f24e4aefdc8ef325f3ee3",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "test/integration/account.http.int-spec.ts",
+      "type": "test",
+      "checksum": "64b34fd3112914a4cb9b4f257afef64a10ff63c7a62874aebf5340f1e0b38a99",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "test/integration/runtime.int-spec.ts",
+      "type": "test",
+      "checksum": "1918680b021729adadf2ddef2b49be18eba349aa274b3330941248840a0d6bc1",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:56:34.164Z"
+    },
+    {
+      "filePath": "test/integration/transfer.http.int-spec.ts",
+      "type": "test",
+      "checksum": "63c159f6b71845f5b3e8ccbe91e407fa7ed73d0d4f9affb2f5d128ee8980733e",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "test/steps/account.steps.ts",
+      "type": "test",
+      "checksum": "175ca0eb046d1a6d872888ed1be532c5bb2df4c9429fdb1250c0c10745cfacd0",
+      "feature": "features/accounts.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "test/steps/transfer.steps.ts",
+      "type": "test",
+      "checksum": "e60d7e6f5cc5c072bbbdf4027a1d39c582e2bd7cfdfeb3109b056577cde6332a",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:26.891Z"
+    },
+    {
+      "filePath": "tsconfig.build.json",
+      "type": "test",
+      "checksum": "cca65441174fe56cd889690dc8fe916f176597b99c8d2fcc29395b987992257e",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    },
+    {
+      "filePath": "tsconfig.json",
+      "type": "test",
+      "checksum": "3d5f419774b303fe446cb8d9f4ba70123461288769a27275f042de6cb70d52a1",
+      "feature": "features/transfers.feature",
+      "generatedAt": "2026-11-28T01:55:25.445Z"
+    }
+  ],
+  "executions": []
+}

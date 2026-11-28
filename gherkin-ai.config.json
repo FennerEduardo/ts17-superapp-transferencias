@@ -1,0 +1,31 @@
+{
+  "projectName": "ts17-superapp-transferencias",
+  "architecture": "hexagonal",
+  "stack": {
+    "language": "typescript",
+    "framework": "nestjs",
+    "orm": "prisma",
+    "database": "postgresql",
+    "validation": "zod",
+    "auth": "jwt-bcrypt",
+    "messaging": "rabbitmq",
+    "testing": "jest"
+  },
+  "frontendStack": {
+    "framework": "angular",
+    "language": "typescript",
+    "stateManagement": "signals"
+  },
+  "rules": {
+    "bcryptCostFactor": 12,
+    "jwtTtlSeconds": 3600,
+    "strictLayerBoundaries": true,
+    "coverageTarget": 85
+  },
+  "outputDir": "./generated-specs",
+  "industry": { "id": "banking" },
+  "api": { "errors": "problem" },
+  "security": {
+    "rateLimit": { "default": "120/m", "perCommand": { "SendTransfer": "10/m" } }
+  }
+}

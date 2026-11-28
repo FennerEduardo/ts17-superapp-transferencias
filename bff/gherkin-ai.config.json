@@ -1,0 +1,19 @@
+{
+  "projectName": "ts17-superapp-bff",
+  "architecture": "hexagonal",
+  "stack": {
+    "language": "typescript",
+    "framework": "nestjs",
+    "orm": "none",
+    "database": "none",
+    "validation": "zod",
+    "auth": "jwt",
+    "messaging": "none",
+    "testing": "jest",
+    "role": "bff"
+  },
+  "rules": {},
+  "outputDir": "./generated-specs",
+  "api": { "errors": "problem" },
+  "bff": { "upstreams": { "core": { "url": "http://transferencias:3000" } } }
+}

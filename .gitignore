@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.ghe/*
+!.ghe/inventory.json
+*.log
+.env
